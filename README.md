@@ -33,15 +33,14 @@ The application uses Google's Gemini models for embeddings and answer generation
 ## 📂 Project Structure
 
 ```
-pdf-rag-faiss-gemini/
+pdf-rag-Assistant/
 │
 ├── Notebook/
 │   └── RAG1__Assistant.ipynb
 │
 ├── sample_data/
-│   ├── sample1.pdf
-│   ├── sample2.pdf
-│   └── README.md
+│   ├── functions-inpython.pdf
+│   
 │
 ├── app.py
 ├── rag.py
