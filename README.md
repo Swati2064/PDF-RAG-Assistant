@@ -36,7 +36,7 @@ The application uses Google's Gemini models for embeddings and answer generation
 📦 pdf-rag-assistant
 │
 ├── 📂 Notebook
-│   └── 📓 RAG1__Assistant.ipynb
+│   └── 📓 RAG1_Assistant.ipynb
 │
 ├── 📂 assets
 │   ├── 🖼️ architecture.png
