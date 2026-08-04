@@ -33,29 +33,30 @@ The application uses Google's Gemini models for embeddings and answer generation
 ## 📂 Project Structure
 
 ```
-pdf-rag-Assistant/
+📦 pdf-rag-assistant
 │
-├── Notebook/
-│   └── RAG1__Assistant.ipynb
+├── 📂 Notebook
+│   └── 📓 RAG1__Assistant.ipynb
 │
-├── sample_data/
-│   ├── functions-inpython.pdf
+├── 📂 assets
+│   ├── 🖼️ architecture.png
+│   ├── 🖼️ app_screenshot.png
 │   
 │
-├── app.py
-├── rag.py
-├── embeddings.py
-├── vector_store.py
-├── prompts.py
-├── utils.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-├── 
+├── 📂 sample_data
+│   ├── 📄 functions-inpython.pdf 
+│   
 │
-└── assets/
-    ├── architecture.png
-    └── demo.gif
+│
+├── 📄 .gitignore
+├── 📄 README.md
+├── 📄 app.py
+├── 📄 embeddings.py
+├── 📄 prompts.py
+├── 📄 rag.py
+├── 📄 requirements.txt
+├── 📄 utils.py
+└── 📄 vector_store.py
 ```
 
 ---
